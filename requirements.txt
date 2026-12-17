@@ -1,0 +1,15 @@
+# Everything needed to run the notebook locally (backend and frontend have their own files)
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+joblib
+jupyter
+ipykernel
+fastapi
+uvicorn[standard]
+streamlit
+requests
+pytest
+httpx

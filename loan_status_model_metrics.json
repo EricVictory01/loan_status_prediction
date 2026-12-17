@@ -1,0 +1,45 @@
+{
+  "best_model": "Decision Tree",
+  "best_params": {
+    "model__criterion": "gini",
+    "model__max_depth": 2,
+    "model__min_samples_leaf": 20
+  },
+  "test_metrics": {
+    "Accuracy": 0.8537,
+    "Precision": 0.8317,
+    "Recall": 0.9882,
+    "F1-score": 0.9032
+  },
+  "all_models": [
+    {
+      "Model": "Logistic Regression",
+      "Train Accuracy": 0.7984,
+      "Accuracy": 0.8537,
+      "Precision": 0.8317,
+      "Recall": 0.9882,
+      "F1-score": 0.9032,
+      "CV F1 (train)": 0.8688
+    },
+    {
+      "Model": "Decision Tree",
+      "Train Accuracy": 0.7984,
+      "Accuracy": 0.8537,
+      "Precision": 0.8317,
+      "Recall": 0.9882,
+      "F1-score": 0.9032,
+      "CV F1 (train)": 0.8703
+    },
+    {
+      "Model": "Random Forest",
+      "Train Accuracy": 0.8187,
+      "Accuracy": 0.8537,
+      "Precision": 0.8384,
+      "Recall": 0.9765,
+      "F1-score": 0.9022,
+      "CV F1 (train)": 0.8695
+    }
+  ],
+  "training_rows": 491,
+  "test_rows": 123
+}
