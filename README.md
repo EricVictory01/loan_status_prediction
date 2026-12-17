@@ -1,3 +1,6 @@
+**Live demo:**[(https://loanstatusprediction-dezbfne7rx4fljuoqfgiqi.streamlit.app/) | **API:** [Render backend] (https://loan-status-prediction-4ckg.onrender.com/docs)
+
+
 # Loan Status Prediction
 
 A machine learning project that predicts whether a loan application is likely to be **approved** or **not approved** from applicant, loan, credit-history, and property-area information.
